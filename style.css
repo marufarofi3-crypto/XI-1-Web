@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('assets/galaxy-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.6);
+  position: relative;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e14eca;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #e14eca;
+}
+
+/* Hamburger menu */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #e14eca;
+  text-shadow: 0 0 10px #e14eca, 0 0 20px #e14eca;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* MENU BUTTONS */
+.menu-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.btn {
+  background: rgba(255,255,255,0.1);
+  border: 2px solid #e14eca;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: #e14eca;
+  color: #000;
+  box-shadow: 0 0 15px #e14eca;
+}
+
+/* PAGE HEADER */
+.page-header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.page-header h1 {
+  font-size: 2.2rem;
+  color: #e14eca;
+  text-shadow: 0 0 10px #e14eca, 0 0 20px #e14eca;
+}
+
+.page-header p {
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+/* STRUKTUR GRID */
+.struktur-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #e14eca;
+  margin-bottom: 0.8rem;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #e14eca;
+}
+
+/* ANGGOTA */
+.anggota {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.anggota h2 {
+  font-size: 1.5rem;
+  color: #e14eca;
+  margin-bottom: 0.5rem;
+}
+
+/* JADWAL GRID */
+.jadwal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.day-box {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.day-box h2 {
+  font-size: 1.3rem;
+  color: #e14eca;
+  margin-bottom: 0.8rem;
+  text-align: center;
+}
+
+.day-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.day-box li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.day-box li:last-child {
+  border-bottom: none;
+}
+
+.day-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #e14eca;
+}
+
+/* MATERI & TUGAS */
+.tugas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.tugas-card {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tugas-card h2 {
+  color: #e14eca;
+  margin-bottom: 0.5rem;
+}
+
+.tugas-card p {
+  margin: 0.3rem 0;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.status.selesai {
+  background: #4caf50;
+  color: #fff;
+}
+
+.status.belum {
+  background: #f44336;
+  color: #fff;
+}
+
+.tugas-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #e14eca;
+}
+
+/* GALERI */
+.galeri-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.galeri-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.galeri-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.galeri-item:hover img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 0.5rem;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.galeri-item:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  color: #e14eca;
+  margin-bottom: 0.2rem;
+}
+
+/* KONTAK */
+.kontak-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.kontak-card {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.kontak-card h2 {
+  color: #e14eca;
+  margin-bottom: 0.5rem;
+}
+
+.kontak-card p {
+  margin: 0.3rem 0;
+}
+
+.kontak-card a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.kontak-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #e14eca;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(0,0,0
